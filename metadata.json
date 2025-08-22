@@ -1,0 +1,5 @@
+{
+  "name": "Copy of QuizCrafter AI",
+  "description": "An intelligent web application that generates high-quality Multiple Choice and True/False quizzes from any provided text content. Users can specify the number of questions and the desired difficulty level.",
+  "requestFramePermissions": []
+}
